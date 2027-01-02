@@ -235,6 +235,16 @@
   .fam-legend{ display:flex; flex-wrap:wrap; gap:6px; }
   table.simple tr[class*="fam-"] td[colspan]{ background:var(--fb) !important; color:var(--fc); border-left:6px solid var(--fc); }
   table.simple tr.sub[class*="fam-"] td:first-child{ background:none; font-weight:400; }
+  /* 音の順番(10節) */
+  .seq{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 3px; margin:6px 0 8px; }
+  .seq span{ padding:4px 8px; border-radius:8px; font-size:13px; font-weight:700; border:1px solid var(--border); background:var(--surface-2); line-height:1.35; }
+  .seq .s1{ background:var(--f-fix-bg); color:var(--f-fix); border-color:var(--f-fix); }
+  .seq .s2{ background:var(--f-both-bg); color:var(--f-both); border-color:var(--f-both); }
+  .seq .sf{ background:var(--f-flame-bg); color:var(--f-flame); border-color:var(--f-flame); }
+  .seq .sm{ background:var(--f-diff-bg); color:var(--f-diff); border-color:var(--f-diff); }
+  .seq .sn{ border-style:dashed; color:var(--muted); font-weight:400; }
+  .seq .rep{ border:none; background:none; color:var(--muted); font-weight:400; font-size:12px; padding:0 2px; }
+  .seq .ar{ color:var(--muted); font-size:12px; font-weight:400; }
   button.jump:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   table.simple tr[class*="fam-"] td:first-child{ border-left:6px solid var(--fc); background:var(--fb); font-weight:700; }
   /* 13節 早見表: ○ = 免状が必要(緑) / ✕ = 免状なしでOK(赤) */
@@ -2281,6 +2291,144 @@
       </div>
       <div class='note-box'><b>参考書にはない補足(自作):</b> 「電力の方式」の2つは、区別しやすいように左の線に色をつけただけです。図は本の文章をもとに私が描いたものです。</div>
     </div>
+
+    <div class="sec-content polish" id="secContent-4-10" hidden>
+      <button type="button" class="back-to-list" data-chapter="4">← 節一覧に戻る</button>
+      <div class="chapter-head">
+        <div class="eyebrow">CHAPTER 4 ・ 10節</div>
+        <h1>地区音響装置の構造・機能</h1>
+      </div>
+      <h2 class="part-head"><span class="part-no">10節</span>地区音響装置の構造・機能</h2>
+      <div class="overview">
+        <div class="ov-label">💬 まずはざっくり</div>
+        <div class="ov-row"><span class="ov-k">どんな話?</span><span>火事を<b>音で知らせる</b>「<b>地区音響装置</b>」の基準の話だよ。<b>ベルやブザー</b>(音響)と<b>スピーカー</b>(音声)では<b>音の大きさが違う</b>こと、音声では<b>女声のあと男声</b>になることが大事です。数字が多い節です。</span></div>
+        <div class="ov-row"><span class="ov-k">試験では?</span><span>この節は<b>9問</b>(★は<span class="hl">【2】</span>の1問)。下の数字は過去問の番号で、押すとその説明が開きます。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><button type="button" class="jump fam-fix" data-jump="d410-db"><span class="fam-tag fam-fix">音圧</span> <b>音圧</b>(90dBと92dB)</button><small>過去問【2】【3】【4】【5】【7】【8】</small></span></li><li><span class="li-n">2</span><span class="li-t"><button type="button" class="jump fam-both" data-jump="d410-voice"><span class="fam-tag fam-both">声</span> <b>女声・男声</b>(感知器作動警報と火災警報)</button><small>過去問【2】【3】【7】【8】【9】</small></span></li><li><span class="li-n">3</span><span class="li-t"><button type="button" class="jump fam-both" data-jump="d410-seq"><span class="fam-tag fam-both">順番</span> 警報の<b>順番</b>(音の並び)</button><small>過去問【9】</small></span></li><li><span class="li-n">4</span><span class="li-t"><button type="button" class="jump fam-p" data-jump="d410-25"><span class="fam-tag fam-p">距離</span> <b>水平距離25m</b></button><small>過去問【2】</small></span></li><li><span class="li-n">5</span><span class="li-t"><button type="button" class="jump fam-r" data-jump="d410-spk"><span class="fam-tag fam-r">音声</span> <b>スピーカー</b>の基準</button><small>過去問【6】</small></span></li><li><span class="li-n">6</span><span class="li-t"><button type="button" class="jump fam-ana" data-jump="d410-rule"><span class="fam-tag fam-ana">規則</span> 配線・カラオケボックス・受信機が複数のとき</button><small>過去問【1】</small></span></li></ol></span></div>
+      </div>
+      <div class="section-sub">🎨 これだけ覚える(色で分けます)</div>
+      <div class="fam-rules">
+        <div class="fam-rule fam-fix"><span class="fr-k">音響(ベル等)</span><span class="fr-v">音圧<b>90dB</b>以上</span><span class="fr-h">1m離れた位置で。公称音圧も90dB以上。</span></div>
+        <div class="fam-rule fam-r"><span class="fr-k">音声(スピーカー)</span><span class="fr-v">音圧<b>92dB</b>以上</span><span class="fr-h">1m離れた位置で。公称音圧も92dB以上。</span></div>
+        <div class="fam-rule fam-flame"><span class="fr-k">感知器作動警報</span><span class="fr-v"><b>女声</b></span><span class="fr-h">感知器が作動した旨の情報などを知らせる。</span></div>
+        <div class="fam-rule fam-diff"><span class="fr-k">火災警報</span><span class="fr-v"><b>男声</b></span><span class="fr-h">火災が発生した旨の情報などを知らせる。</span></div>
+        <div class="fam-rule fam-p"><span class="fr-k">水平距離</span><span class="fr-v"><b>25m</b>以下</span><span class="fr-h">各階ごとに、その階の各部分から一の地区音響装置まで。</span></div>
+        <div class="fam-rule fam-r"><span class="fr-k">スピーカー</span><span class="fr-v">入力インピーダンス<b>80%</b>以上</span><span class="fr-h">300Hz以上8kHz以下の範囲で、定格インピーダンスの80%以上。</span></div>
+      </div>
+      <div class='note-box'><b>参考書にはない補足(自作):</b> この色分けは、見分けやすいように私がつけたものです。色が見えにくくても分かるように、名前の札も付けています。</div>
+      <div class="section-sub">🔎 見分けの一覧</div>
+      <div class="defs"><div class="def" id="d410-table"><div class="def-name">感知器作動警報と火災警報の見分け</div><div class="def-body"><div style="overflow-x:auto"><table class="simple" style="font-size:13px"><tr><th style="padding:6px 6px;white-space:nowrap">警報</th><th style="padding:6px 6px">声</th><th style="padding:6px 6px">音の順番(くりかえし)</th></tr><tr class="fam-flame"><td style="padding:6px 6px"><span style="white-space:nowrap">感知器<br>作動警報</span></td><td style="padding:6px 6px"><span style="white-space:nowrap"><b>女声</b></span></td><td style="padding:6px 6px">第1警報音 → 音声 → 1秒の無音</td></tr><tr class="fam-diff"><td style="padding:6px 6px"><span style="white-space:nowrap">火災警報</span></td><td style="padding:6px 6px"><span style="white-space:nowrap"><b>男声</b></span></td><td style="padding:6px 6px">第1警報音 → 音声 → 1秒の無音 → 第1警報音 → 音声 → 1秒の無音 → <b>第2警報音</b> → 1秒の無音</td></tr></table></div><small style="color:var(--muted)">上の表は、本の記述を、私が表にしたものです。</small></div></div></div>
+      <div class="fold-bar"><div class="section-sub">📌 くわしい説明(押すと開きます)</div><button type="button" class="hy-toggle fold-toggle" aria-pressed="false">すべて開く</button></div>
+      <div class="defs">
+        <div class="fam-grp fam-none">全体像</div>
+        <div class="def" id="d410-what"><div class="def-name">地区音響装置とは</div><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">受信機の<b>地区音響鳴動装置</b>(受信機で地区音響装置を鳴らす装置)から発せられた信号を受信して、<b>音響</b>又は<b>音声</b>により火災の発生を報知するもの。</span></li><li><span class="li-n">2</span><span class="li-t">基準は2本立て。<b>規則</b>(24条1項5号・5の2号)による基準と、<b>消防庁告示</b>による基準がある。</span></li></ol></div></div>
+        <div class="def fam-ana" id="d410-terms"><details class="fold"><summary class="def-name"><span class="fam-tag">用語</span><span class="dn-t">用語(音響装置・音声切替装置)<span class="q-chip">過去問【8】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>音響装置</b>…ベル、ブザー、スピーカー等の音響又は音声による警報を発するものをいう。</span></li><li><span class="li-n">2</span><span class="li-t"><b>音声切替装置</b>…地区音響鳴動装置から、音響により警報を発する音響装置を鳴動させるための信号を受信したときに、<b>音声により警報を発する音響装置に信号を発信して</b>これを鳴動させるものをいう。</span></li></ol></div><figure class="zk"><svg viewBox="0 0 340 172" style="max-width:420px" role="img" aria-label="音響装置の概念図。受信機の地区音響鳴動装置から、ベル・ブザー等の音響装置へ直接、または音声切替装置を通してスピーカー等へ信号が送られる"><rect class="bld" x="4" y="22" width="112" height="126" rx="4"/><text x="60" y="16" text-anchor="middle" class="b" style="font-size:11.5px">受信機</text><rect class="shop" x="14" y="38" width="92" height="34" rx="3"/><text x="60" y="59" text-anchor="middle" class="b" style="font-size:11px">(主)音響装置</text><rect class="shop" x="14" y="92" width="92" height="46" rx="3"/><text x="60" y="111" text-anchor="middle" class="b" style="font-size:11px">地区音響</text><text x="60" y="126" text-anchor="middle" class="b" style="font-size:11px">鳴動装置</text><path class="arr" d="M106 104 L132 104 L132 46 L208 46 M201 43 L208 46 L201 49"/><path class="arr" d="M132 104 L132 128 L150 128 M143.7 131 L150 128 L143.7 125"/><rect class="office" x="208" y="28" width="128" height="36" rx="3"/><text x="272" y="43" text-anchor="middle" class="b" style="font-size:11px">ベル・ブザー等</text><text x="272" y="57" text-anchor="middle" class="m" style="font-size:10px">(音響で警報)</text><rect class="office" x="150" y="108" width="74" height="40" rx="3"/><text x="187" y="125" text-anchor="middle" class="b" style="font-size:10.5px">音声切替</text><text x="187" y="139" text-anchor="middle" class="b" style="font-size:10.5px">装置</text><path class="arr" d="M224 128 L240 128 M233.7 131 L240 128 L233.7 125"/><rect class="office" x="240" y="108" width="96" height="40" rx="3"/><text x="288" y="125" text-anchor="middle" class="b" style="font-size:10.5px">スピーカー等</text><text x="288" y="139" text-anchor="middle" class="m" style="font-size:10px">(音声で警報)</text><rect x="142" y="8" width="196" height="146" rx="4" style="fill:none;stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3"/><text x="240" y="165" text-anchor="middle" class="m" style="font-size:10.5px">地区音響装置</text></svg><figcaption>音響装置の概念図(本の図をもとに描き直した簡略図です)</figcaption></figure></details></div>
+        <div class="fam-grp fam-fix">音の大きさ</div>
+        <div class="def fam-fix" id="d410-db"><details class="fold"><summary class="def-name"><span class="fam-tag">音圧</span><span class="dn-t">音圧(90dBと92dB)<span class="q-chip">過去問【2】〜【5】【7】【8】</span></span></summary><div class="def-body">音圧は、取り付けられた音響装置の<b>中心から1m離れた位置</b>で測ります。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>音響</b>(音声で警報を発するものを除く)…<span class="hl">90dB以上</span>(規則)。</span></li><li><span class="li-n">2</span><span class="li-t"><b>音声</b>(音声で警報を発するものに限る)…<span class="hl">92dB以上</span>(規則)。</span></li><li><span class="li-n">3</span><span class="li-t">告示の<b>公称音圧</b>も同じ。音響で警報を発する音響装置は<b>90dB以上</b>、音声で警報を発する音響装置は<b>92dB以上</b>。</span></li></ol></div></details></div>
+        <div class="fam-grp fam-p">距離</div>
+        <div class="def fam-p" id="d410-25"><details class="fold"><summary class="def-name"><span class="fam-tag">距離</span><span class="dn-t">水平距離25m以下<span class="q-chip">過去問【2】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">各階ごとに、その階の各部分から一の地区音響装置までの<b>水平距離が25m以下</b>となるように設けること。</span></li></ol></div><figure class="zk"><svg viewBox="0 0 340 150" style="max-width:420px" role="img" aria-label="各階のどの部分からも、地区音響装置まで水平距離25m以下になるように設ける。円は25mの範囲"><defs><clipPath id="c25"><rect x="30" y="16" width="280" height="100" rx="3"/></clipPath></defs><rect class="bld" x="30" y="16" width="280" height="100" rx="3"/><circle clip-path="url(#c25)" cx="110" cy="66" r="72" style="fill:var(--f-p-bg);opacity:.7;stroke:var(--f-p);stroke-width:1.4;stroke-dasharray:4 3"/><circle clip-path="url(#c25)" cx="230" cy="66" r="72" style="fill:var(--f-p-bg);opacity:.7;stroke:var(--f-p);stroke-width:1.4;stroke-dasharray:4 3"/><circle class="cn" cx="110" cy="66" r="4"/><circle class="cn" cx="230" cy="66" r="4"/><path class="arr" d="M110 66 L150 36" style="stroke-width:1.2"/><text x="170" y="36" text-anchor="middle" class="b" style="font-size:12px">25m以下</text><text x="110" y="92" text-anchor="middle" class="m" style="font-size:10.5px">地区音響装置</text><text x="230" y="92" text-anchor="middle" class="m" style="font-size:10.5px">地区音響装置</text><text x="170" y="138" text-anchor="middle" class="b" style="font-size:11px">どの部分からも、どれかの装置まで25m以下</text></svg><figcaption>各階の水平距離(本の図をもとに描き直した簡略図です)</figcaption></figure></details></div>
+        <div class="fam-grp fam-both">声と音の順番</div>
+        <div class="def fam-both" id="d410-voice"><details class="fold"><summary class="def-name"><span class="fam-tag">声</span><span class="dn-t">女声と男声(音声による警報)<span class="q-chip">過去問【2】【3】【7】【8】【9】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>感知器作動警報</b>に係る音声は、<b>女声</b>によるものとし、自動火災報知設備の感知器が作動した旨の情報又はこれに関連する内容を周知するものであること。</span></li><li><span class="li-n">2</span><span class="li-t"><b>火災警報</b>に係る音声は、<b>男声</b>によるものとし、火災が発生した旨の情報又はこれに関連する内容を周知するものであること。</span></li></ol></div></details></div>
+        <div class="def fam-both" id="d410-seq"><details class="fold"><summary class="def-name"><span class="fam-tag">順番</span><span class="dn-t">警報の順番(音の並び)<span class="q-chip">過去問【9】</span></span></summary><div class="def-body">音声による警報の構成です(告示)。<b>感知器作動警報</b>は、次の順に連続するものを反復します。<div class="seq"><span class="s1">第1警報音</span><b class="ar">→</b><span class="sf">音声(女声)</span><b class="ar">→</b><span class="sn">1秒間の無音</span><b class="ar">→</b><span class="rep">くりかえし</span></div><b>火災警報</b>は、次の順に連続するものを反復します。<div class="seq"><span class="s1">第1警報音</span><b class="ar">→</b><span class="sm">音声(男声)</span><b class="ar">→</b><span class="sn">1秒間の無音</span><b class="ar">→</b><span class="s1">第1警報音</span><b class="ar">→</b><span class="sm">音声(男声)</span><b class="ar">→</b><span class="sn">1秒間の無音</span><b class="ar">→</b><span class="s2">第2警報音</span><b class="ar">→</b><span class="sn">1秒間の無音</span><b class="ar">→</b><span class="rep">くりかえし</span></div><small>警報音や音声の並びの図を、本の文章をもとに、私が色つきの並びにしたものです。</small></div></details></div>
+        <div class="def fam-both" id="d410-switch"><details class="fold"><summary class="def-name"><span class="fam-tag">切替</span><span class="dn-t">音声切替装置の機能<span class="q-chip">過去問【3】</span></span></summary><div class="def-body">音声による警報の鳴動は、次によること(告示)。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t">地区音響鳴動装置から信号を受信した場合に、<b>感知器が作動した旨の警報(感知器作動警報)</b>を<b>自動的</b>に発すること。</span></li><li><span class="li-n">2</span><span class="li-t">感知器作動警報の作動中に地区音響鳴動装置から信号を受信した場合<b>又は一定時間が経過した場合</b>に、<b>火災である旨の警報(火災警報)</b>を<b>自動的</b>に発すること。</span></li></ol></div></details></div>
+        <div class="fam-grp fam-r">スピーカー(音声)</div>
+        <div class="def fam-r" id="d410-spk"><details class="fold"><summary class="def-name"><span class="fam-tag">音声</span><span class="dn-t">スピーカーの基準<span class="q-chip">過去問【6】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>入力インピーダンス</b>は、周波数が<b>300Hz以上8kHz以下</b>の範囲で、定格インピーダンスの<span class="hl">80%以上</span>であること(告示 第五)。</span></li><li><span class="li-n">2</span><span class="li-t">音声で警報を発するものの<b>スピーカーに至る回路</b>は、自動火災報知設備の信号回路における信号の伝達に影響を及ぼさないように設けるとともに、他の電気回路によって<b>誘導障害</b>が生じないように設けること(規則)。</span></li></ol></div><div class="note-box"><b>本の説明「スピーカーのインピーダンス」</b><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">入力インピーダンスは、スピーカーの入力端子からみて内部回路の<b>電気抵抗</b>を表す。この数値が大きいほど電流が流れにくく、小さいと流れやすくなる。</span></li><li><span class="li-n">2</span><span class="li-t">音質の良し悪しとは直接関係しない。考えるときに重要なのは<b>アンプ側</b>のインピーダンス。</span></li><li><span class="li-n">3</span><span class="li-t">周波数によって変化する特性がある。そこで<b>定格インピーダンス</b>は、ある周波数範囲において<b>最も低い数値</b>としている。</span></li><li><span class="li-n">4</span><span class="li-t">基準で入力インピーダンスを規定値以上に定めているのは、定格インピーダンスより<b>低くなり過ぎる</b>と、アンプから電気信号を流したときスピーカーの内部回路に<b>大きな電流</b>が流れ、<b>スピーカーを破損</b>させる危険があるため。</span></li></ol></div></details></div>
+        <div class="fam-grp fam-ana">そのほかの基準</div>
+        <div class="def fam-ana" id="d410-struct"><details class="fold"><summary class="def-name"><span class="fam-tag">構造</span><span class="dn-t">構造及び機能(告示 第三)<span class="q-chip">過去問【6】【7】</span></span></summary><div class="def-body">地区音響装置の構造及び機能は、次による(告示)。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t">ほこり又は湿気により機能に異常が生じないこと。</span></li><li><span class="li-n">2</span><span class="li-t">腐食により機能に異常が生じるおそれがある部分には、防食のための措置が講じられていること。</span></li><li><span class="li-n">3</span><span class="li-t">主要部の<b>外箱の材料</b>は、<b>不燃性又は難燃性</b>のものとすること。</span></li><li><span class="li-n">4</span><span class="li-t">配線は、十分な電流容量を有し、かつ、的確に接続されていること。</span></li><li><span class="li-n">5</span><span class="li-t">誤接続のおそれのあるものにあっては、誤接続を防止するための適当な措置が講じられていること。</span></li><li><span class="li-n">6</span><span class="li-t">部品は、機能に異常が生じないように取り付けられていること。</span></li><li><span class="li-n">7</span><span class="li-t">充電部は、外部から容易に人が触れることができないように、十分に保護されていること。</span></li><li><span class="li-n">8</span><span class="li-t"><b>公称音圧</b>は、音響により警報を発する音響装置にあっては<b>90dB以上</b>、音声により警報を発する音響装置にあっては<b>92dB以上</b>とすること。</span></li></ol><small>告示の号番号は3〜10。ここでは順に並べ直しました。</small></div></details></div>
+        <div class="def fam-ana" id="d410-rule"><details class="fold"><summary class="def-name"><span class="fam-tag">規則</span><span class="dn-t">そのほかの規則(配線・個室・受信機が複数のとき)<span class="q-chip">過去問【1】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">地区音響装置は、<b>階段又は傾斜路</b>に設ける場合を除き、<b>感知器の作動と連動</b>して作動するように設けること。</span></li><li><span class="li-n">2</span><span class="li-t">受信機から地区音響装置までの<b>配線</b>は、<b>600V2種ビニル絶縁電線</b>又はこれと同等以上の<b>耐熱性</b>を有する電線を使用して、金属管工事等により設けること。</span></li><li><span class="li-n">3</span><span class="li-t">一の防火対象物に<b>2以上の受信機</b>が設けられているときは、<b>いずれの受信機からも</b>鳴動させることができるものであること。</span></li><li><span class="li-n">4</span><span class="li-t"><b>ダンスホール、カラオケボックス</b>その他これらに類するもので、室内又は室外の音響が聞き取りにくい場所に設ける場合は、当該場所において他の警報音又は騒音と<b>明らかに区別して</b>聞き取ることができるように措置されていること。</span></li><li><span class="li-n">5</span><span class="li-t">令別表第1(2)項ニ(カラオケボックス等)のうち、遊興のために<b>ヘッドホン、イヤホン</b>その他これに類する物品を客に利用させる役務の用に供する個室があるものにあっては、当該役務を<b>提供している間においても</b>、当該個室において警報音を確実に聞き取ることができるように措置されていること。</span></li><li><span class="li-n">6</span><span class="li-t"><small>地区音響装置は、P型2級受信機で接続できる回線の数が一のもの等を除き、上のように設ける(規則)。</small></span></li></ol></div></details></div>
+      </div>
+      <div class="section-sub">📝 過去問 10節【1】〜【9】</div>
+      <div id="quizArea-ch4-10" class="quiz-list"></div>
+    </div>
+
+    <div class="sec-content polish" id="secContent-4-11" hidden>
+      <button type="button" class="back-to-list" data-chapter="4">← 節一覧に戻る</button>
+      <div class="chapter-head">
+        <div class="eyebrow">CHAPTER 4 ・ 11節(前半)</div>
+        <h1>ガス漏れ火災警報設備(前半)</h1>
+      </div>
+      <h2 class="part-head"><span class="part-no">11節</span>ガス漏れ火災警報設備(前半)</h2>
+      <div class="overview">
+        <div class="ov-label">💬 まずはざっくり</div>
+        <div class="ov-row"><span class="ov-k">どんな話?</span><span><b>ガス漏れ</b>を見つけて知らせる設備の前半だよ。ここでは、設備の構成、<b>受信機</b>、検知器の<b>3つの検知方式</b>(半導体式・接触燃焼式・気体熱伝導度式)、ガスの<b>爆発の限界</b>を整理します。後半は警報装置と設置基準です。</span></div>
+        <div class="ov-row"><span class="ov-k">試験では?</span><span>この節は全部で<b>8問</b>あり、前半で扱うのは<b>4問</b>(【1】【2】【4】【8】、★はありません)。下の数字は過去問の番号で、押すとその説明が開きます。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><button type="button" class="jump fam-ana" data-jump="d411a-method"><span class="fam-tag fam-ana">方式</span> 検知方式は<b>3種類</b>(熱電対式・空気管式はちがう)</button><small>過去問【1】【2】【8】</small></span></li><li><span class="li-n">2</span><span class="li-t"><button type="button" class="jump fam-diff" data-jump="d411a-semi"><span class="fam-tag fam-diff">半導体式</span> <b>半導体式</b>のしくみ(吸着→電気伝導度の上昇)</button><small>過去問【1】</small></span></li><li><span class="li-n">3</span><span class="li-t"><button type="button" class="jump fam-ana" data-jump="d411a-def"><span class="fam-tag fam-ana">検知器</span> 検知器の<b>種類</b>(軽い・重い・全ガス用)</button><small>過去問【4】</small></span></li><li><span class="li-n">4</span><span class="li-t"><button type="button" class="jump fam-r" data-jump="d411a-recv"><span class="fam-tag fam-r">受信機</span> 受信機の<b>60秒</b></button><small>過去問【8】</small></span></li><li><span class="li-n">5</span><span class="li-t"><button type="button" class="jump fam-ana" data-jump="d411a-out"><span class="fam-tag fam-ana">出力</span> <b>有電圧</b>出力方式</button><small>過去問【8】</small></span></li><li><span class="li-n">6</span><span class="li-t"><button type="button" class="jump fam-ana" data-jump="d411a-relay"><span class="fam-tag fam-ana">中継器</span> 中継器の<b>5秒・60秒</b></button><small>過去問【8】</small></span></li></ol></span></div>
+      </div>
+      <div class="section-sub">🎨 これだけ覚える(色で分けます)</div>
+      <div class="fam-rules">
+        <div class="fam-rule fam-diff"><span class="fr-k">半導体式</span><span class="fr-v">抵抗が<b>減る</b></span><span class="fr-h">ガスが<b>吸着</b>して、電気伝導度が上がる。</span></div>
+        <div class="fam-rule fam-fix"><span class="fr-k">接触燃焼式</span><span class="fr-v">抵抗が<b>増える</b></span><span class="fr-h">ガスが触媒で<b>燃焼</b>して、温度が上がる。</span></div>
+        <div class="fam-rule fam-both"><span class="fr-k">気体熱伝導度式</span><span class="fr-v">抵抗が<b>減る</b></span><span class="fr-h">ガスで<b>温度が下がる</b>(メタンは空気より熱を伝えやすい)。</span></div>
+        <div class="fam-rule fam-p"><span class="fr-k">作動の目安</span><span class="fr-v"><b>1/4</b>以上で作動</span><span class="fr-h">爆発下限界の1/4以上で確実に作動。1/200以下では作動してはならない。</span></div>
+        <div class="fam-rule fam-r"><span class="fr-k">受信機</span><span class="fr-v"><b>60秒</b>以内に表示</span><span class="fr-h">受信開始からガス漏れ表示まで。主音響装置は1m離れて70dB以上。ガス漏れ灯は黄色。</span></div>
+      </div>
+      <div class='note-box'><b>参考書にはない補足(自作):</b> この色分けは、見分けやすいように私がつけたものです。色が見えにくくても分かるように、名前の札も付けています。</div>
+      <div class="section-sub">🔎 見分けの一覧</div>
+      <div class="defs"><div class="def" id="d411a-table"><div class="def-name">検知方式の見分け(まとめ表)</div><div class="def-body"><div style="overflow-x:auto"><table class="simple" style="font-size:13px"><tr><th style="padding:6px 6px;white-space:nowrap">方式</th><th style="padding:6px 6px">検出素子</th><th style="padding:6px 6px">ガスがあると</th><th style="padding:6px 6px">電気抵抗</th></tr><tr class="fam-diff"><td style="padding:6px 6px">半導体式</td><td style="padding:6px 6px">酸化スズなどの<b>半導体</b>にヒーターと電極</td><td style="padding:6px 6px">高温の半導体にガスが<b>吸着</b>し、電気伝導度が上昇</td><td style="padding:6px 6px"><b>減少</b></td></tr><tr class="fam-fix"><td style="padding:6px 6px">接触<br>燃焼式</td><td style="padding:6px 6px"><b>白金線コイル</b>+多孔質の酸化アルミナ+酸化触媒</td><td style="padding:6px 6px">ガスが触媒で<b>燃焼</b>し、温度が上昇</td><td style="padding:6px 6px"><b>増大</b></td></tr><tr class="fam-both"><td style="padding:6px 6px">気体熱<br>伝導度式</td><td style="padding:6px 6px">白金線コイル+酸化スズなどの半導体</td><td style="padding:6px 6px">ガスを吹き付けると<b>温度が低下</b>(メタンは熱を伝えやすい)</td><td style="padding:6px 6px"><b>減少</b></td></tr></table></div><small style="color:var(--muted)">上の表は、本の記述を、私が1つの表にまとめ直したものです。</small></div></div></div>
+      <div class="fold-bar"><div class="section-sub">📌 くわしい説明(押すと開きます)</div><button type="button" class="hy-toggle fold-toggle" aria-pressed="false">すべて開く</button></div>
+      <div class="defs">
+        <div class="fam-grp fam-none">設備・受信機</div>
+        <div class="def" id="d411a-what"><div class="def-name">ガス漏れ火災警報設備とは</div><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>燃料用ガス</b>又は<b>自然発生する可燃性ガス</b>の漏れを検知し、防火対象物の関係者又は利用者に警報する設備。</span></li><li><span class="li-n">2</span><span class="li-t"><b>ガス漏れ検知器(検知器)と受信機</b>、又は<b>検知器・中継器・受信機</b>で構成されたものに、<b>警報装置</b>を付加したものをいう(中継器規格第2条2号)。</span></li><li><span class="li-n">3</span><span class="li-t">構成図の<b>貫通部</b>とは、燃料用ガスを供給する導管が、その防火対象物又はその部分の<b>外壁を貫通する場所</b>をいう(規則第24条の2の3 1号イ)。</span></li></ol></div><figure class="zk"><svg viewBox="0 0 340 170" style="max-width:420px" role="img" aria-label="ガス漏れ火災警報設備の構成。検知器と受信機、または検知器・中継器・受信機で構成し、これに警報装置を付加する"><rect class="shop" x="4" y="20" width="78" height="44" rx="4"/><text x="43" y="38" text-anchor="middle" class="b" style="font-size:11px">ガス漏れ</text><text x="43" y="53" text-anchor="middle" class="b" style="font-size:11px">検知器(G)</text><path class="arr" d="M82 42 L112 42 M105.7 45 L112 42 L105.7 39"/><rect class="bld" x="112" y="20" width="70" height="44" rx="4"/><text x="147" y="46" text-anchor="middle" class="b" style="font-size:12px">中継器</text><path class="arr" d="M182 42 L212 42 M205.7 45 L212 42 L205.7 39"/><rect class="office" x="212" y="20" width="124" height="44" rx="4"/><text x="274" y="38" text-anchor="middle" class="b" style="font-size:12px">受信機</text><text x="274" y="53" text-anchor="middle" class="m" style="font-size:10.5px">(G型など)</text><path class="arr" d="M43 64 V86 H274 V70 M271 76 L274 69 L277 76" style="stroke-dasharray:4 3"/><text x="158" y="82" text-anchor="middle" class="m" style="font-size:10.5px">中継器を使わない構成もある</text><rect class="office" x="40" y="102" width="260" height="56" rx="4" style="stroke-dasharray:4 3"/><text x="170" y="120" text-anchor="middle" class="b" style="font-size:11.5px">警報装置を付加する</text><text x="170" y="135" text-anchor="middle" class="m" style="font-size:10px">音声警報装置・ガス漏れ表示灯・</text><text x="170" y="148" text-anchor="middle" class="m" style="font-size:10px">検知区域警報装置</text><path class="arr" d="M170 102 V92" style="stroke-width:1.2"/></svg><figcaption>設備の構成(本の文章をもとに、私が図にしたものです。本の構成図は載せていません)</figcaption></figure></div>
+        <div class="def fam-r" id="d411a-recv"><details class="fold"><summary class="def-name"><span class="fam-tag">受信機</span><span class="dn-t">G型・GP型・GR型受信機<span class="q-chip">過去問【8】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>G型受信機</b>は、ガス漏れ信号を受信し、ガス漏れの発生を防火対象物の関係者に報知するもの(受信機規格第2条11号)。</span></li><li><span class="li-n">2</span><span class="li-t">G型・GP型・GR型受信機は、ガス漏れ信号を受信したとき、<b>黄色のガス漏れ灯</b>及び<b>主音響装置</b>によりガス漏れの発生を、<b>地区表示装置</b>により当該ガス漏れの発生した警戒区域を、それぞれ<b>自動的に表示</b>するものでなければならない(受信機規格第6条4項)。</span></li><li><span class="li-n">3</span><span class="li-t">主音響装置は、音響装置の中心から<b>前方1m</b>離れた地点で測定した音圧が<span class="hl">70dB以上</span>であること(受信機規格第4条1号ロ)。</span></li><li><span class="li-n">4</span><span class="li-t">GP型・GR型受信機の地区表示装置は、<b>火災</b>の発生した警戒区域と<b>ガス漏れ</b>の発生した警戒区域とを<b>明確に識別</b>できるように表示するものでなければならない(受信機規格第6条6項)。</span></li><li><span class="li-n">5</span><span class="li-t">受信機の受信開始からガス漏れ表示までの所要時間は<span class="hl">60秒以内</span>であること。</span></li></ol></div><div class="note-box"><b>本の図「G型受信機各部の名称例」に出てくる名前</b><br>ガス漏れ灯(黄色)・故障灯・地区表示灯・故障地区灯・主音響装置・ガス漏れ表示試験スイッチ・回路導通試験スイッチ・回線選択スイッチ・電圧計</div></details></div>
+        <div class="fam-grp fam-none">検知器</div>
+        <div class="def fam-ana" id="d411a-def"><details class="fold"><summary class="def-name"><span class="fam-tag">検知器</span><span class="dn-t">検知器とは・検知器の種類<span class="q-chip">過去問【4】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>検知器</b>とは、ガス漏れを検知し、中継器若しくは受信機に<b>ガス漏れ信号を発信</b>するもの、又はガス漏れを検知し、ガス漏れの発生を<b>音響により警報</b>するとともに中継器若しくは受信機にガス漏れ信号を発信するものをいう。</span></li><li><span class="li-n">2</span><span class="li-t">検知器は、消防庁長官が定める基準に適合するものでなければならない(規則24条の2の3 第2項)。</span></li><li><span class="li-n">3</span><span class="li-t">検知器は、対象とするガスにより<b>3種類</b>に分けられる。<ol class="def-list" style="margin-top:6px"><li><span class="li-n">①</span><span class="li-t"><b>空気より軽い</b>ガス用</span></li><li><span class="li-n">②</span><span class="li-t"><b>空気より重い</b>ガス用</span></li><li><span class="li-n">③</span><span class="li-t"><b>全ガス用</b>(①と②の両方のガスを検知対象としたもの)</span></li></ol></span></li><li><span class="li-n">4</span><span class="li-t"><b>全ガス用</b>の検知器は、使用されるガスの種類により異なる。<b>空気より重いガス</b>であれば、<b>低い位置</b>に設置する。</span></li></ol></div><small>本の過去問の解説より。音響警報を発するもの(警報ブザー)を備えた検知器と、信号のみ発信する検知器があります。</small></details></div>
+        <div class="fam-grp fam-diff">検知方式(3種類)</div>
+        <div class="def fam-ana" id="d411a-method"><details class="fold"><summary class="def-name"><span class="fam-tag">方式</span><span class="dn-t">検知方式は3種類<span class="q-chip">過去問【1】【2】【8】</span></span></summary><div class="def-body">検知器の検知方式は、<b>半導体式</b>・<b>接触燃焼式</b>・<b>気体熱伝導度式</b>の3種類です。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>熱電対式</b>や<b>空気管式</b>は、ガスの検知方式ではありません(熱感知器の方式です)。</span></li><li><span class="li-n">2</span><span class="li-t">いずれの検知器も、ガスの濃度が<b>爆発下限界の1/4以上</b>のときに確実に作動し、<b>1/200以下</b>のときに作動してはならない。</span></li></ol></div></details></div>
+        <div class="def fam-diff" id="d411a-semi"><details class="fold"><summary class="def-name"><span class="fam-tag">半導体式</span><span class="dn-t">半導体式<span class="q-chip">過去問【1】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">検出素子は、<b>酸化スズなどの半導体</b>の中に<b>ヒーターと電極</b>を組み込んだ構造。</span></li><li><span class="li-n">2</span><span class="li-t">半導体をヒーターで高温にした状態で可燃性ガスを通過させると、半導体の表面に可燃性ガスが<b>吸着</b>して<b>電気伝導度が上昇</b>する。</span></li><li><span class="li-n">3</span><span class="li-t">この変化に伴い、電極間の<b>抵抗値は減少</b>することから、可燃性ガス濃度を検知できる。</span></li></ol></div></details></div>
+        <div class="def fam-fix" id="d411a-cat"><details class="fold"><summary class="def-name"><span class="fam-tag">接触燃焼式</span><span class="dn-t">接触燃焼式</span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">検出素子は、<b>白金線コイル</b>の周囲に多孔質の<b>酸化アルミナ</b>を焼結させ、表面に<b>酸化触媒</b>を付着させた構造。</span></li><li><span class="li-n">2</span><span class="li-t">この素子を白金線コイルで高温にして可燃性ガスを接触させると、可燃性ガスは触媒表面で<b>接触燃焼</b>し、白金線コイルの温度は更に<b>上昇</b>する。</span></li><li><span class="li-n">3</span><span class="li-t">温度上昇に伴い、素子端子間の<b>電気抵抗は増大</b>することから、可燃性ガス濃度を検知できる。</span></li></ol></div></details></div>
+        <div class="def fam-both" id="d411a-therm"><details class="fold"><summary class="def-name"><span class="fam-tag">気体熱伝導度式</span><span class="dn-t">気体熱伝導度式</span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">検出素子は、<b>白金線コイル</b>の周囲に<b>酸化スズなどの半導体</b>を塗り固めた構造。</span></li><li><span class="li-n">2</span><span class="li-t">この素子を白金線コイルで高温にして、空気と可燃性ガスの混合ガスを吹き付けると、<b>温度が低下</b>する。温度低下の程度は、気体の<b>熱伝導度</b>に応じて変化する。</span></li><li><span class="li-n">3</span><span class="li-t"><b>熱伝導度</b>(熱伝導率ともいう)は、物質の熱伝導のしやすさの程度を表す量。物質ごとに異なり、空気とメタンを比較すると<b>メタンの方が大きい</b>。</span></li><li><span class="li-n">4</span><span class="li-t">従って、メタン濃度が大きくなるほど検出素子の温度は低下し、素子端子間の<b>電気抵抗は減少</b>する。このことから、メタンガス濃度を検知できる。</span></li><li><span class="li-n">5</span><span class="li-t">高価な白金のかわりに<b>サーミスタ</b>を用いたものが多い。</span></li></ol></div></details></div>
+        <div class="fam-grp fam-p">爆発の限界</div>
+        <div class="def fam-p" id="d411a-limit"><details class="fold"><summary class="def-name"><span class="fam-tag">数字</span><span class="dn-t">爆発の限界(爆発下限界・爆発上限界)</span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">可燃性のガスは、空気との<b>混合比率がある範囲内</b>にあるとき、点火すると爆発する。この範囲外にあるときは、点火しても爆発しない。</span></li><li><span class="li-n">2</span><span class="li-t"><b>爆発下限界</b>は、混合ガスが爆発する<b>下限</b>の混合比率。<b>爆発上限界</b>は、爆発する<b>上限</b>の混合比率。混合ガスは、薄すぎても濃すぎても爆発しない。</span></li><li><span class="li-n">3</span><span class="li-t">混合ガス中の可燃性ガスの<b>容積比</b>で表す。例えば10%なら、混合ガス中に可燃性ガスが10%、空気が90%含まれていることを表す。</span></li><li><span class="li-n">4</span><span class="li-t">爆発下限界と爆発上限界は、可燃性ガスの<b>種類により異なる</b>。</span></li><li><span class="li-n">5</span><span class="li-t">都市ガスの主成分である<b>メタン</b>は、爆発下限界が約<b>5%</b>。したがって都市ガス用検知器は、<b>1.25%</b>(5%の1/4)以上で確実に作動し、<b>0.025%</b>(5%の1/200)以下で作動してはならない。</span></li></ol></div><figure class="zk"><svg viewBox="0 0 340 190" style="max-width:420px" role="img" aria-label="検知器の感度。爆発範囲の下限界の4分の1以上で確実に作動し、200分の1以下では作動してはならない"><rect x="120" y="14" width="64" height="44" style="fill:var(--f-flame-bg);stroke:var(--ink);stroke-width:1.6"/><text x="152" y="40" text-anchor="middle" class="b" style="font-size:11px">爆発範囲</text><rect x="120" y="58" width="64" height="44" style="fill:var(--surface-2);stroke:var(--ink);stroke-width:1.6"/><rect x="120" y="102" width="64" height="44" style="fill:var(--f-fix-bg);stroke:var(--ink);stroke-width:1.6"/><rect x="120" y="146" width="64" height="32" style="fill:var(--surface-2);stroke:var(--ink);stroke-width:1.6"/><text x="114" y="18" text-anchor="end" class="m" style="font-size:10.5px">上限界</text><text x="114" y="62" text-anchor="end" class="b" style="font-size:10.5px">下限界(5%)</text><text x="114" y="106" text-anchor="end" class="b" style="font-size:10.5px">1/4(1.25%)</text><text x="114" y="150" text-anchor="end" class="b" style="font-size:10.5px">1/200(0.025%)</text><path class="arr" d="M206 124 V76 M202 83 L206 75 L210 83" style="stroke-width:2.2"/><text x="218" y="100" text-anchor="start" class="grn" style="font-size:12px">確実に作動</text><text x="218" y="115" text-anchor="start" class="m" style="font-size:10.5px">(1/4以上)</text><path class="arr" d="M206 150 V176 M202 169 L206 177 L210 169" style="stroke-width:2.2"/><text x="218" y="166" text-anchor="start" class="red" style="font-size:11.5px">作動してはならない</text><text x="218" y="181" text-anchor="start" class="m" style="font-size:10.5px">(1/200以下)</text></svg><figcaption>検知器の感度(本の図をもとに描き直した簡略図です。目盛りの間隔は正確ではありません)</figcaption></figure></details></div>
+        <div class="fam-grp fam-ana">出力信号・中継器</div>
+        <div class="def fam-ana" id="d411a-out"><details class="fold"><summary class="def-name"><span class="fam-tag">出力</span><span class="dn-t">ガス検知出力信号(有電圧と無電圧接点)<span class="q-chip">過去問【8】</span></span></summary><div class="def-body">検知器がガスを検知したときの信号の出力方式には、<b>有電圧出力方式</b>と<b>無電圧接点方式</b>があります。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>有電圧出力方式</b>は、通常監視時とガス漏れ検知時に<b>異なる電圧</b>を出力する。監視時DC6V、ガス漏れ検知時DC12Vを出力するものが多い。</span></li><li><span class="li-n">2</span><span class="li-t">有電圧出力方式では、電源や信号線の故障時に信号線の電圧が<b>0V</b>となることから、それぞれの電圧を判別することで、監視状態・異常検知・故障の識別が可能となる。</span></li><li><span class="li-n">3</span><span class="li-t"><b>無電圧接点方式</b>は、ガス漏れ検知時に内部の<b>接点を閉じる</b>方式。ガス漏れ検知器の電源異常時にも接点を閉じる機構を有している。</span></li></ol></div></details></div>
+        <div class="def fam-ana" id="d411a-relay"><details class="fold"><summary class="def-name"><span class="fam-tag">中継器</span><span class="dn-t">中継器の所要時間<span class="q-chip">過去問【8】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">自動火災報知設備及びガス漏れ火災警報設備の<b>中継器</b>は、受信開始から発信開始までの所要時間が<span class="hl">5秒以内</span>でなければならない(中継器規格第4条)。</span></li><li><span class="li-n">2</span><span class="li-t">ただし、ガス漏れ信号に係る所要時間は、<b>ガス漏れ信号の受信開始からガス漏れ表示までの所要時間が5秒以内である受信機</b>に接続するものに限り、<span class="hl">60秒以内</span>とすることができる。</span></li></ol></div></details></div>
+      </div>
+      <div class="section-sub">📝 過去問 11節【1】【2】【4】【8】</div>
+      <div id="quizArea-ch4-11" class="quiz-list"></div>
+    </div>
+
+    <div class="sec-content polish" id="secContent-4-12" hidden>
+      <button type="button" class="back-to-list" data-chapter="4">← 節一覧に戻る</button>
+      <div class="chapter-head">
+        <div class="eyebrow">CHAPTER 4 ・ 11節(後半)</div>
+        <h1>ガス漏れ火災警報設備(後半)</h1>
+      </div>
+      <h2 class="part-head"><span class="part-no">11節</span>ガス漏れ火災警報設備(後半)</h2>
+      <div class="overview">
+        <div class="ov-label">💬 まずはざっくり</div>
+        <div class="ov-row"><span class="ov-k">どんな話?</span><span>ガス漏れ火災警報設備の後半だよ。ここでは、<b>警報装置</b>(音声警報装置・ガス漏れ表示灯・検知区域警報装置)、<b>標準遅延時間</b>、そして検知器を<b>どこに付けるか</b>(軽ガスは天井近く、重ガスは床近く)を整理します。数字が多い節です。</span></div>
+        <div class="ov-row"><span class="ov-k">試験では?</span><span>この節の過去問のうち、後半で扱うのは<b>4問</b>(【3】【5】【6】【7】、★はありません)。下の数字は過去問の番号で、押すとその説明が開きます。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><button type="button" class="jump fam-r" data-jump="d411b-speaker"><span class="fam-tag fam-r">警報</span> 音声警報装置の<b>スピーカー</b>(水平距離25m)</button><small>過去問【3】</small></span></li><li><span class="li-n">2</span><span class="li-t"><button type="button" class="jump fam-r" data-jump="d411b-area"><span class="fam-tag fam-r">警報</span> <b>検知区域警報装置</b>(1mで70dB・設けなくてよい場合)</button><small>過去問【3】</small></span></li><li><span class="li-n">3</span><span class="li-t"><button type="button" class="jump fam-p" data-jump="d411b-delay"><span class="fam-tag fam-p">時間</span> <b>標準遅延時間</b>の合計</button><small>過去問【5】</small></span></li><li><span class="li-n">4</span><span class="li-t"><button type="button" class="jump fam-diff" data-jump="d411b-light"><span class="fam-tag fam-diff">軽ガス</span> <b>軽ガス</b>の検知器の位置</button><small>過去問【6】</small></span></li><li><span class="li-n">5</span><span class="li-t"><button type="button" class="jump fam-fix" data-jump="d411b-heavy"><span class="fam-tag fam-fix">重ガス</span> <b>重ガス</b>の検知器の位置</button><small>過去問【7】</small></span></li><li><span class="li-n">6</span><span class="li-t"><button type="button" class="jump fam-ana" data-jump="d411b-spa"><span class="fam-tag fam-ana">温泉</span> <b>温泉</b>の採取設備</button><small>過去問【7】</small></span></li></ol></span></div>
+      </div>
+      <div class="section-sub">🎨 これだけ覚える(色で分けます)</div>
+      <div class="fam-rules">
+        <div class="fam-rule fam-diff"><span class="fr-k">軽ガス(都市ガス)</span><span class="fr-v"><b>8m</b>以内・天井の<b>下0.3m</b></span><span class="fr-h">検知器の<b>下端</b>が天井面等の下方0.3m以内。</span></div>
+        <div class="fam-rule fam-fix"><span class="fr-k">重ガス(プロパン)</span><span class="fr-v"><b>4m</b>以内・床の<b>上0.3m</b></span><span class="fr-h">検知器の<b>上端</b>が床面の上方0.3m以内。</span></div>
+        <div class="fam-rule fam-p"><span class="fr-k">標準遅延時間</span><span class="fr-v">合計<b>60秒</b>以内</span><span class="fr-h">検知器の標準遅延時間+受信機の標準遅延時間。</span></div>
+        <div class="fam-rule fam-r"><span class="fr-k">警報装置</span><span class="fr-v"><b>3つ</b></span><span class="fr-h">音声警報装置(スピーカー25m)・ガス漏れ表示灯(前方3m)・検知区域警報装置(1mで70dB)。</span></div>
+        <div class="fam-rule fam-ana"><span class="fr-k">温泉の採取設備</span><span class="fr-v">周囲<b>10m</b>につき1個以上</span><span class="fr-h">ガス濃度指示装置は防災センター等に設ける。</span></div>
+      </div>
+      <div class='note-box'><b>参考書にはない補足(自作):</b> この色分けは、見分けやすいように私がつけたものです。色が見えにくくても分かるように、名前の札も付けています。</div>
+      <div class="section-sub">🔎 見分けの一覧</div>
+      <div class="defs"><div class="def" id="d411b-table"><div class="def-name">軽ガスと重ガスの見分け(まとめ表)</div><div class="def-body"><div style="overflow-x:auto"><table class="simple" style="font-size:13px"><tr><th style="padding:6px 6px;white-space:nowrap">ガス</th><th style="padding:6px 6px">燃焼機器・貫通部から</th><th style="padding:6px 6px">検知器の高さ</th></tr><tr class="fam-diff"><td style="padding:6px 6px">軽ガス<br><small>(主に都市ガス)</small></td><td style="padding:6px 6px">水平距離<b>8m</b>以内</td><td style="padding:6px 6px"><b>下端</b>が天井面等の<b>下方0.3m以内</b></td></tr><tr class="fam-fix"><td style="padding:6px 6px">重ガス<br><small>(プロパンガス)</small></td><td style="padding:6px 6px">水平距離<b>4m</b>以内</td><td style="padding:6px 6px"><b>上端</b>が床面の<b>上方0.3m以内</b></td></tr></table></div><small style="color:var(--muted)">上の表は、本の記述を、私が表にしたものです。</small></div></div></div>
+      <div class="defs"><div class="def" id="d411b-nums"><div class="def-name">数字の一覧(後半)</div><div class="def-body"><div style="overflow-x:auto"><table class="simple" style="font-size:13px"><tr><th style="padding:6px 6px">項目</th><th style="padding:6px 6px">数字</th></tr><tr><td style="padding:6px 6px">検知区域警報装置の音圧</td><td style="padding:6px 6px">1m離れて<b>70dB</b>以上</td></tr><tr><td style="padding:6px 6px">ガス漏れ表示灯</td><td style="padding:6px 6px">前方<b>3m</b>離れて点灯が識別できる</td></tr><tr><td style="padding:6px 6px">音声警報装置のスピーカー</td><td style="padding:6px 6px">各階の各部分から水平距離<b>25m</b>以下</td></tr><tr><td style="padding:6px 6px">検知器+受信機の標準遅延時間の合計</td><td style="padding:6px 6px"><b>60秒</b>以内</td></tr><tr><td style="padding:6px 6px">検知器を設置できない場所</td><td style="padding:6px 6px">換気口の吹き出し口から<b>1.5m</b>以内</td></tr><tr><td style="padding:6px 6px">温泉の採取設備</td><td style="padding:6px 6px">周囲の長さ<b>10m</b>につき1個以上</td></tr><tr><td style="padding:6px 6px">受信機の操作スイッチの高さ</td><td style="padding:6px 6px"><b>0.8m</b>(いすに座って操作するものは0.6m)以上<b>1.5m</b>以下</td></tr></table></div><small style="color:var(--muted)">上の表は、本に出てくる数字を、私が1つの表に集めたものです。</small></div></div></div>
+      <div class="fold-bar"><div class="section-sub">📌 くわしい説明(押すと開きます)</div><button type="button" class="hy-toggle fold-toggle" aria-pressed="false">すべて開く</button></div>
+      <div class="defs">
+        <div class="fam-grp fam-none">警報装置</div>
+        <div class="def" id="d411b-alarm"><div class="def-name">警報装置は3つ</div><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">警報装置は、<b>音声警報装置</b>・<b>ガス漏れ表示灯</b>・<b>検知区域警報装置</b>から構成されている(規則24条の2の3 4号)。</span></li><li><span class="li-n">2</span><span class="li-t"><small>注意:ガス漏れ火災警報設備の警報装置は、自動火災報知設備の<b>地区音響装置に相当</b>する。</small></span></li></ol></div></div>
+        <div class="def fam-r" id="d411b-speaker"><details class="fold"><summary class="def-name"><span class="fam-tag">警報</span><span class="dn-t">音声警報装置<span class="q-chip">過去問【3】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>音声</b>によりガス漏れの発生を防火対象物の関係者及び利用者に警報する装置。</span></li><li><span class="li-n">2</span><span class="li-t">音圧及び音色は、他の<b>警報音又は騒音と明らかに区別</b>して聞き取ることができること。</span></li><li><span class="li-n">3</span><span class="li-t">スピーカーは、各階ごとに、その階の各部分から一のスピーカーまでの<b>水平距離が25m以下</b>となるように設けること。</span></li></ol></div></details></div>
+        <div class="def fam-r" id="d411b-lamp"><details class="fold"><summary class="def-name"><span class="fam-tag">警報</span><span class="dn-t">ガス漏れ表示灯</span></summary><div class="def-body">検知器の作動と連動し、<b>表示灯</b>によりガス漏れの発生を<b>通路にいる</b>防火対象物の関係者に警報する装置。次による。ただし、一の警戒区域が<b>一の室</b>からなる場合には、設けないことができる。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t">検知器を設ける室が<b>通路に面している</b>場合には、当該通路に面する部分の<b>出入口付近</b>に設けること。</span></li><li><span class="li-n">2</span><span class="li-t"><b>前方3m</b>離れた地点で点灯していることを明確に識別できるように設けること。</span></li></ol></div></details></div>
+        <div class="def fam-r" id="d411b-area"><details class="fold"><summary class="def-name"><span class="fam-tag">警報</span><span class="dn-t">検知区域警報装置<span class="q-chip">過去問【3】</span></span></summary><div class="def-body">検知器の作動と連動し、<b>音響</b>によりガス漏れの発生を<b>検知区域</b>において防火対象物の関係者に警報する装置。検知区域は、一の検知器が有効にガス漏れを検知できる区域をいう。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t">当該装置から<b>1m</b>離れた位置で、音圧が<span class="hl">70dB以上</span>となるものであること。</span></li><li><span class="li-n">2</span><span class="li-t">次の場合は、設けないことができる。<ol class="def-list" style="margin-top:6px"><li><span class="li-n">ア</span><span class="li-t"><b>警報機能を有する検知器</b>を設置する場合</span></li><li><span class="li-n">イ</span><span class="li-t"><b>機械室</b>その他常時人がいない場所及び<b>貫通部</b></span></li></ol></span></li></ol></div></details></div>
+        <div class="fam-grp fam-p">時間・受信機</div>
+        <div class="def fam-p" id="d411b-delay"><details class="fold"><summary class="def-name"><span class="fam-tag">時間</span><span class="dn-t">標準遅延時間(60秒)<span class="q-chip">過去問【5】</span></span></summary><div class="def-body"><b>検知器の標準遅延時間</b>と<b>受信機の標準遅延時間</b>の合計が<span class="hl">60秒以内</span>であること(規則24条の2の3 8号)。<div class="seq"><span class="s1">検知器の標準遅延時間</span><b class="ar">+</b><span class="s2">受信機の標準遅延時間</span><b class="ar">=</b><span class="sn">60秒以内</span></div><ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>検知器の標準遅延時間</b>とは、検知器がガス漏れ信号を発する濃度のガスを検知してから、ガス漏れ信号を<b>発するまで</b>の標準的な時間。</span></li><li><span class="li-n">2</span><span class="li-t"><b>受信機の標準遅延時間</b>とは、受信機がガス漏れ信号を受信してから、ガス漏れが発生した旨の<b>表示をするまで</b>の標準的な時間。</span></li></ol></div></details></div>
+        <div class="def fam-p" id="d411b-recv"><details class="fold"><summary class="def-name"><span class="fam-tag">受信機</span><span class="dn-t">受信機の設置基準</span></summary><div class="def-body">受信機は、次に定めるところにより設けること(規則24条の2の3 3号)。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t">操作スイッチは、床面からの高さが<b>0.8m</b>(いすに座って操作するものにあっては<b>0.6m</b>)以上<b>1.5m</b>以下の箇所に設けること。</span></li><li><span class="li-n">2</span><span class="li-t">一の防火対象物に<b>2以上の受信機</b>を設けるときは、これらの受信機のある場所相互の間で<b>同時に通話</b>することができる設備を設けること。</span></li><li><span class="li-n">3</span><span class="li-t"><b>防災センター</b>等に設けること。</span></li></ol><small>本には、この3つ(ハ・ホ・ヘ)だけが載っています。</small></div></details></div>
+        <div class="fam-grp fam-diff">検知器の設置基準(規則24条の2の3 1号)</div>
+        <div class="def fam-diff" id="d411b-light"><details class="fold"><summary class="def-name"><span class="fam-tag">軽ガス</span><span class="dn-t">軽ガス(空気に対する比重が1未満)<span class="q-chip">過去問【6】</span></span></summary><div class="def-body">空気より軽いガス(<b>軽ガス</b>)は、主に<b>都市ガス</b>が該当する(都市ガスでも一部で空気より重いものがある)。次により設ける。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t">ガス燃焼機器又は貫通部から<b>水平距離で8m以内</b>の位置に設けること。</span></li><li><span class="li-n">2</span><span class="li-t">天井面等が<b>0.6m以上突出したはり等</b>によって区画されている場合は、当該はり等より<b>燃焼機器側又は貫通部側</b>に設けること。</span></li><li><span class="li-n">3</span><span class="li-t">ガス燃焼機器が使用され、又は貫通部が存する室の天井面等の付近に<b>吸気口</b>がある場合には、天井面等が0.6m以上突出したはり等によって区画されていない吸気口のうち、燃焼機器等又は貫通部から<b>最も近いもの</b>の付近に設けること。</span></li><li><span class="li-n">4</span><span class="li-t">検知器の<b>下端</b>は、天井面等の<b>下方0.3m以内</b>の位置に設けること。</span></li></ol><small>※天井面等とは、天井の室内に面する部分又は天井がない場合にあっては、上階の床の下面をいう。</small></div><figure class="zk"><svg viewBox="0 0 330 146" style="max-width:420px" role="img" aria-label="軽ガス用(都市ガスなど)検知器の設置の模式図"><path d="M10 20 H250 M10 124 H250" style="stroke:var(--ink);stroke-width:2.2"/><text x="252" y="24" text-anchor="start" class="m" style="font-size:10px">天井面</text><text x="252" y="128" text-anchor="start" class="m" style="font-size:10px">床面</text><rect class="shop" x="14" y="100" width="40" height="24" rx="2"/><text x="34" y="116" text-anchor="middle" class="b" style="font-size:9.5px">燃焼機器</text><rect class="ct" x="170" y="30" width="22" height="22" rx="2" style="stroke:var(--f-diff);stroke-width:2.6"/><text x="181" y="46" text-anchor="middle" class="b" style="font-size:12px">G</text><path class="arr" d="M54 86 H170 M61 83 L54 86 L61 89 M164 83 L170 86 L164 89" style="stroke-width:1.2"/><text x="112" y="80" text-anchor="middle" class="b" style="font-size:11px">水平距離 8m以内</text><path class="arr" d="M212 20 V52 M209 27 L212 19 L215 27 M209 45 L212 53 L215 45" style="stroke-width:1.2"/><text x="220" y="40" text-anchor="start" class="b" style="font-size:11px">0.3m以内</text><text x="212" y="66" text-anchor="middle" class="m" style="font-size:9.5px">(検知器の下端)</text></svg><figcaption>軽ガス用(都市ガスなど)(本の図をもとに描き直した簡略図です)</figcaption></figure></details></div>
+        <div class="fam-grp fam-fix">重ガス</div>
+        <div class="def fam-fix" id="d411b-heavy"><details class="fold"><summary class="def-name"><span class="fam-tag">重ガス</span><span class="dn-t">重ガス(空気に対する比重が1を超える)<span class="q-chip">過去問【7】</span></span></summary><div class="def-body">空気より重いガス(<b>重ガス</b>)は、<b>プロパンガス</b>が該当する。次により設ける。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t">ガス燃焼機器又は貫通部から<b>水平距離で4m以内</b>の位置に設けること。</span></li><li><span class="li-n">2</span><span class="li-t">検知器の<b>上端</b>は、床面の<b>上方0.3m以内</b>の位置に設けること。</span></li></ol></div><figure class="zk"><svg viewBox="0 0 330 146" style="max-width:420px" role="img" aria-label="重ガス用(プロパンガスなど)検知器の設置の模式図"><path d="M10 20 H250 M10 124 H250" style="stroke:var(--ink);stroke-width:2.2"/><text x="252" y="24" text-anchor="start" class="m" style="font-size:10px">天井面</text><text x="252" y="128" text-anchor="start" class="m" style="font-size:10px">床面</text><rect class="shop" x="14" y="100" width="40" height="24" rx="2"/><text x="34" y="116" text-anchor="middle" class="b" style="font-size:9.5px">燃焼機器</text><rect class="ct" x="110" y="96" width="22" height="22" rx="2" style="stroke:var(--f-fix);stroke-width:2.6"/><text x="121" y="112" text-anchor="middle" class="b" style="font-size:12px">G</text><path class="arr" d="M54 86 H110 M61 83 L54 86 L61 89 M104 83 L110 86 L104 89" style="stroke-width:1.2"/><text x="82" y="80" text-anchor="middle" class="b" style="font-size:11px">水平距離 4m以内</text><path class="arr" d="M152 92 V124 M149 99 L152 91 L155 99 M149 117 L152 125 L155 117" style="stroke-width:1.2"/><text x="160" y="112" text-anchor="start" class="b" style="font-size:11px">0.3m以内</text><text x="152" y="140" text-anchor="middle" class="m" style="font-size:9.5px">(検知器の上端)</text></svg><figcaption>重ガス用(プロパンガスなど)(本の図をもとに描き直した簡略図です)</figcaption></figure></details></div>
+        <div class="fam-grp fam-ana">そのほか</div>
+        <div class="def fam-ana" id="d411b-spa"><details class="fold"><summary class="def-name"><span class="fam-tag">温泉</span><span class="dn-t">温泉の採取設備<span class="q-chip">過去問【7】</span></span></summary><div class="def-body"><ol class="def-list"><li><span class="li-n">1</span><span class="li-t">温泉の採取のための設備の<b>周囲の長さ10mにつき1個以上</b>、当該設備の付近でガスを有効に検知できる場所に設けるとともに、ガスの濃度を指示するための装置を設けること。</span></li><li><span class="li-n">2</span><span class="li-t">この場合、<b>ガス濃度指示装置</b>は、<b>防災センター等</b>に設けること。</span></li></ol></div></details></div>
+        <div class="def fam-ana" id="d411b-no"><details class="fold"><summary class="def-name"><span class="fam-tag">禁止</span><span class="dn-t">検知器を設置できない場所</span></summary><div class="def-body">ガス漏れ検知器(検知器)は、次の場所に設けてはならない。<ol class="def-list"><li><span class="li-n">1</span><span class="li-t"><b>出入口の付近</b>で外部の気流がひんぱんに流通する場所</span></li><li><span class="li-n">2</span><span class="li-t"><b>換気口</b>の空気の吹き出し口から<b>1.5m以内</b>の場所</span></li><li><span class="li-n">3</span><span class="li-t">ガス燃焼機器の<b>廃ガス</b>に触れやすい場所</span></li><li><span class="li-n">4</span><span class="li-t">その他ガス漏れの発生を有効に検知することができない場所</span></li></ol></div></details></div>
+      </div>
+      <div class="section-sub">📝 過去問 11節【3】【5】【6】【7】</div>
+      <div id="quizArea-ch4-12" class="quiz-list"></div>
+    </div>
   </div>
 
   <footer>
@@ -2308,7 +2456,7 @@
     "消防設備士の義務", "防火管理者", "検定制度"
   ];
 
-  function renderSecList(sections, chapterNo, containerId, alias){
+  function renderSecList(sections, chapterNo, containerId, alias, numLabels){
     alias = alias || {};
     var area = document.getElementById(containerId);
     var listWrap = document.getElementById('secList-' + chapterNo);
@@ -2344,7 +2492,8 @@
         var h1 = content.querySelector('.chapter-head h1');
         label.textContent = h1 ? h1.textContent.replace(/^★\s*/, '') : title;
       }else{
-        num.textContent = secNo;
+        num.textContent = (numLabels && numLabels[secNo]) || secNo;
+        if(numLabels && numLabels[secNo]) num.classList.add('range');
         label.textContent = title;
       }
       row.appendChild(num);
@@ -4814,7 +4963,7 @@
 
   // ---- 3章 ----
   var CH3_SECTIONS = ["オームの法則", "合成抵抗", "直流回路", "電圧計と電流計", "電池の内部抵抗とキルヒホッフの法則", "電気材料", "導体の抵抗", "電力と電力量", "電流と磁界", "電気力線", "電磁誘導", "クーロンの法則", "静電誘導", "コンデンサ", "指示電気計器", "クランプ式電流計", "正弦波交流の各種数値", "正弦波交流の基礎", "正弦波交流の位相差", "交流のRLC直列回路", "交流のRLC並列回路", "過渡現象", "交流の電力と力率", "放電現象", "蓄電池", "変圧器", "三相誘導電動機"];
-  var CH4_SECTIONS = ["受信機", "感知器の種別", "熱感知器の構造・機能", "煙感知器の構造・機能", "炎感知器の構造・機能", "熱煙複合式感知器の構造・機能", "非火災報の原因等", "発信機の構造・機能", "中継器の構造・機能", "地区音響装置の構造・機能", "ガス漏れ火災警報設備"];
+  var CH4_SECTIONS = ["受信機", "感知器の種別", "熱感知器の構造・機能", "煙感知器の構造・機能", "炎感知器の構造・機能", "熱煙複合式感知器の構造・機能", "非火災報の原因等", "発信機の構造・機能", "中継器の構造・機能", "地区音響装置の構造・機能", "ガス漏れ火災警報設備(前半:設備・受信機・検知方式)", "ガス漏れ火災警報設備(後半:警報装置・設置基準)"];
 
   var PROBLEMS_CH3_2 = [
   {
@@ -6886,6 +7035,251 @@
 
   renderQuiz(PROBLEMS_CH4_8, 'quizArea-ch4-8');
 
+  var PROBLEMS_CH4_10 = [
+  {
+    "no": "10節 【1】",
+    "type": "single",
+    "q": "自動火災報知設備の地区音響装置(音声により警報を発するものを除く。)について、消防法令上、誤っているものは次のうちどれか。",
+    "opts": [
+      "受信機から地区音響装置までの配線は、600V2種ビニル絶縁電線又はこれと同等以上の耐熱性を有する電線を使用すること。",
+      "ダンスホール、カラオケボックスその他これらに類するもので、室内又は室外の音響が聞き取りにくい場所に地区音響装置を設ける場合にあっては、当該場所において他の警報音又は騒音と明らかに区別して聞き取ることができるように措置されていること。",
+      "令別表第1(2)項ニに定める個室店舗等で、遊興のためにヘッドホン、イヤホンその他これに類する物品を客に利用させる役務の用に供する個室があるものにあっては、当該役務を提供している間を除き、当該個室において警報音を確実に聞き取ることができるように措置されていること。",
+      "地区音響装置は、一の防火対象物に2以上の受信機が設けられているときは、いずれの受信機からも鳴動させることができること。"
+    ],
+    "answer": 2,
+    "ex": "<b class='ans'>正解は選択肢3(誤っているものを選ぶ問題)。</b>ヘッドホンなどを客に利用させる個室は、当該役務を提供している<b>間においても</b>、警報音を確実に聞き取れるように措置されていなければなりません。選択肢3は「間を<b>除き</b>」としているので誤りです。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。受信機から地区音響装置までの配線は、600V2種ビニル絶縁電線又はこれと同等以上の耐熱性を有する電線を使います。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい。ダンスホールやカラオケボックスなど音が聞き取りにくい場所では、他の警報音や騒音と明らかに区別して聞き取れるように措置します。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。「提供している間を除き」ではなく、<b>提供している間においても</b>、警報音を確実に聞き取れるようにします。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。受信機が2以上あるときは、どの受信機からも鳴動させることができるようにします。</span></li></ol>"
+  },
+  {
+    "no": "10節 【2】",
+    "type": "single",
+    "q": "P型1級受信機に接続する地区音響装置について、消防庁告示上、誤っているものは次のうちどれか。[編]",
+    "opts": [
+      "音響により、警報を発するものの音圧は、取り付けられた音響装置の中心から1m離れた位置で90dB以上であること。",
+      "音声により、警報を発するものの音圧は、取り付けられた音響装置の中心から1m離れた位置で92dB以上であること。",
+      "階ごとに、その階の各部分から一の地区音響装置までの水平距離が25m以下となるように設けること。",
+      "地区音響装置の感知器作動警報に係る音声は、男声によるものとすること。",
+      "階段又は傾斜路に設ける場合を除き、感知器の作動と連動して作動すること。"
+    ],
+    "answer": 3,
+    "ex": "<b class='ans'>正解は選択肢4(誤っているものを選ぶ問題)。</b>感知器作動警報に係る音声は<b>女声</b>で、そのあとの火災警報に係る音声が<b>男声</b>です。選択肢4は「感知器作動警報は男声」としているので誤りです。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。音響の音圧は、中心から1m離れた位置で<b>90dB以上</b>。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい。音声の音圧は、中心から1m離れた位置で<b>92dB以上</b>。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 正しい。各階で、各部分から一の地区音響装置まで<b>水平距離25m以下</b>。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り。感知器作動警報は<b>女声</b>(これが答え)。</span></li><li><span class=\"li-n\">5</span><span class=\"li-t\"><b>選択肢5:</b> 正しい。階段又は傾斜路に設ける場合を除き、感知器の作動と連動して作動するように設けます。</span></li></ol>",
+    "freq": true
+  },
+  {
+    "no": "10節 【3】",
+    "type": "single",
+    "q": "自動火災報知設備の地区音響装置の構造及び機能について、消防庁告示上、正しいものは次のうちどれか。",
+    "opts": [
+      "音声により警報を発する音響装置の公称音圧は、90dB以上とすること。",
+      "音響により警報を発する音響装置の公称音圧は、87dB以上とすること。",
+      "音声切替装置による感知器作動警報に係る音声は、男声によるものとすること。",
+      "音声切替装置は、地区音響鳴動装置から信号を受信した場合において、感知器が作動した旨の警報を自動的に発すること。"
+    ],
+    "answer": 3,
+    "ex": "<b class='ans'>正解は選択肢4。</b>音声切替装置は、地区音響鳴動装置から信号を受信した場合に、<b>感知器が作動した旨の警報(感知器作動警報)を自動的に発する</b>ものです。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 誤り。音声による警報の公称音圧は<b>92dB以上</b>です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。音響による警報の公称音圧は<b>90dB以上</b>です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。感知器作動警報に係る音声は<b>女声</b>、そのあとの火災警報に係る音声が男声です。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。音声切替装置の機能(告示 第四)です。</span></li></ol>"
+  },
+  {
+    "no": "10節 【4】",
+    "type": "single",
+    "q": "P型1級受信機に接続する地区音響装置(音声により警報を発するものを除く。)の音圧について、消防法令に定められているものは次のうちどれか。",
+    "opts": [
+      "音圧は取り付けられた音響装置の中心から1m離れた位置で、60dB以上であること。",
+      "音圧は取り付けられた音響装置の中心から1m離れた位置で、70dB以上であること。",
+      "音圧は取り付けられた音響装置の中心から1m離れた位置で、80dB以上であること。",
+      "音圧は取り付けられた音響装置の中心から1m離れた位置で、90dB以上であること。"
+    ],
+    "answer": 3,
+    "ex": "<b class='ans'>正解は選択肢4。</b>音声で警報を発するものを除く(音響の)地区音響装置は、中心から1m離れた位置で<b>90dB以上</b>です。音声による警報の場合は<b>92dB以上</b>です。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 誤り。60dBではなく90dB以上です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。70dBではなく90dB以上です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。80dBではなく90dB以上です。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。90dB以上です。</span></li></ol>"
+  },
+  {
+    "no": "10節 【5】",
+    "type": "single",
+    "q": "P型1級受信機に接続する地区音響装置の音圧について、消防法令上、正しいものは次のうちどれか。ただし、音声により警報を発するものは除くものとする。",
+    "opts": [
+      "音圧は、取り付けられた音響装置の中心から3m離れた位置で、60dB以上であること。",
+      "音圧は、取り付けられた音響装置の中心から1m離れた位置で、60dB以上であること。",
+      "音圧は、取り付けられた音響装置の中心から3m離れた位置で、90dB以上であること。",
+      "音圧は、取り付けられた音響装置の中心から1m離れた位置で、90dB以上であること。"
+    ],
+    "answer": 3,
+    "ex": "<b class='ans'>正解は選択肢4。</b>測る位置は<b>中心から1m</b>、大きさは<b>90dB以上</b>です。距離(1m)と数字(90dB)の組合せに注意します。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 誤り。3m、60dBの組合せは、どちらも違います。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。1mは合っていますが、60dBではなく90dB以上です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。90dBは合っていますが、3mではなく1mです。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。1m離れた位置で90dB以上。</span></li></ol>"
+  },
+  {
+    "no": "10節 【6】",
+    "type": "single",
+    "q": "自動火災報知設備の地区音響装置(音声により警報を発するものに限る。)について、消防法令及び消防庁告示上、誤っているものは次のうちどれか。",
+    "opts": [
+      "スピーカーに至る回路は、自動火災報知設備の信号回路における信号の伝達に影響を及ぼさないように設けるとともに、他の電気回路によって誘導障害が生じないように設けること。",
+      "配線は、十分な電流容量を有し、かつ、的確に接続されていること。",
+      "周波数が300Hz以上8kHz以下の範囲における入力インピーダンスは、定格インピーダンスの60%以上であること。",
+      "主要部の外箱の材料は、不燃性又は難燃性のものとすること。"
+    ],
+    "answer": 2,
+    "ex": "<b class='ans'>正解は選択肢3(誤っているものを選ぶ問題)。</b>入力インピーダンスは、定格インピーダンスの<b>80%以上</b>です。選択肢3は「60%以上」としているので誤りです。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。規則による基準です(スピーカーに至る回路)。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい。告示の構造及び機能(第三)です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。<b>80%以上</b>(告示 第五)。これが答え。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。告示の構造及び機能(第三)です。</span></li></ol>"
+  },
+  {
+    "no": "10節 【7】",
+    "type": "single",
+    "q": "自動火災報知設備の地区音響装置の構造及び機能について、消防庁告示上、正しいものは次のうちどれか。",
+    "opts": [
+      "主要部の外箱の材料は、不燃性又は難燃性のものとすること。",
+      "音声により警報を発する音響装置の公称音圧は、90dB以上とすること。",
+      "音響により警報を発する音響装置の公称音圧は、92dB以上とすること。",
+      "感知器作動警報に係る音声は、男声によるものとし、自動火災報知設備の感知器が作動した旨の情報又はこれに関連する内容を周知するものであること。"
+    ],
+    "answer": 0,
+    "ex": "<b class='ans'>正解は選択肢1。</b>主要部の外箱の材料は<b>不燃性又は難燃性</b>のものとします(告示 第三)。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。告示 第三です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。音声は<b>92dB以上</b>、音響は90dB以上です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。音響は<b>90dB以上</b>、音声が92dB以上です。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り。感知器作動警報に係る音声は<b>女声</b>、そのあとの火災警報に係る音声が男声です。</span></li></ol>"
+  },
+  {
+    "no": "10節 【8】",
+    "type": "single",
+    "q": "自動火災報知設備に使用する地区音響装置について、消防庁告示上、誤っているものは次のうちどれか。",
+    "opts": [
+      "音響装置とは、ベル、ブザー、スピーカー等の音響又は音声により警報を発するものをいう。",
+      "音響により警報を発する音響装置の公称音圧は、90dB以上であること。",
+      "音声により警報を発する音響装置の公称音圧は、92dB以上であること。",
+      "音声切替装置を備えた地区音響装置の、感知器作動警報に係る音声は、男声によるものであること。"
+    ],
+    "answer": 3,
+    "ex": "<b class='ans'>正解は選択肢4(誤っているものを選ぶ問題)。</b>感知器作動警報に係る音声は<b>女声</b>で、そのあとの火災警報に係る音声が<b>男声</b>です。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。告示 第二(用語の意義)です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい。告示 第三です(音響は90dB以上)。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 正しい。告示 第三です(音声は92dB以上)。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り。感知器作動警報は<b>女声</b>(これが答え)。</span></li></ol>"
+  },
+  {
+    "no": "10節 【9】",
+    "type": "single",
+    "q": "地区音響装置の音声切替装置の機能のうち、音声による警報について、消防庁告示上、誤っているものは次のうちどれか。",
+    "opts": [
+      "感知器作動警報は、第1警報音、音声、1秒間の無音状態の順に連続するものを反復する構成のものでなければならない。",
+      "火災警報は、第2警報音、音声、1秒間の無音状態の順に連続するものを反復する構成のものでなければならない。",
+      "感知器作動警報に係る音声は、女声によるものとし、自動火災報知設備の感知器が作動した旨の情報又はこれに関連する内容を周知するものでなければならない。",
+      "火災警報に係る音声は、男声によるものとし、火災が発生した旨の情報又はこれに関連する内容を周知するものでなければならない。"
+    ],
+    "answer": 1,
+    "ex": "<b class='ans'>正解は選択肢2(誤っているものを選ぶ問題)。</b>火災警報は、「第1警報音、音声、1秒の無音、第1警報音、音声、1秒の無音、<b>第2警報音</b>、1秒の無音」の順に連続するものを反復する構成です。選択肢2のように「第2警報音、音声、1秒の無音」の繰り返しではありません。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。告示 第四です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。火災警報は上のように、<b>第1警報音→音声→無音</b>を2回くりかえしてから<b>第2警報音</b>が入る構成です(これが答え)。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 正しい。告示 第四です。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。告示 第四です。</span></li></ol>"
+  }
+];
+
+  renderQuiz(PROBLEMS_CH4_10, 'quizArea-ch4-10');
+
+  var PROBLEMS_CH4_11 = [
+  {
+    "no": "11節 【1】",
+    "type": "single",
+    "q": "ガス漏れ火災警報設備に使用されている検知器の検知方式として、正しいものは次のうちどれか。",
+    "opts": [
+      "可燃性ガスによるイオン電流の変化を利用して検知する方式",
+      "可燃性ガスによる光電素子の受光量の変化に伴う電気抵抗の変化を利用して検知する方式",
+      "可燃性ガスの燃焼による熱起電力の発生を利用して検知する方式",
+      "可燃性ガスの吸着による半導体の電気伝導度の変化を利用して検知する方式"
+    ],
+    "answer": 3,
+    "ex": "<b class='ans'>正解は選択肢4。</b>半導体式は、半導体の表面に可燃性ガスが<b>吸着</b>して<b>電気伝導度が変化(上昇)</b>することを利用します。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 誤り。イオン電流の変化を利用するのは、煙感知器(イオン化式スポット型)です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。受光量の変化を利用するのは、煙感知器(光電式)です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。熱起電力を利用するのは、熱感知器(熱電対式の差動式分布型)です。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。半導体式の検知方式です。</span></li></ol>"
+  },
+  {
+    "no": "11節 【2】",
+    "type": "multi",
+    "q": "ガス漏れ検知器に用いられている代表的なガスの検知方式として、不適当なものを次のうちから2つ選びなさい。[編]",
+    "opts": [
+      "熱電対式",
+      "半導体式",
+      "空気管式",
+      "接触燃焼式",
+      "気体熱伝導度式"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "ex": "<b class='ans'>正解は選択肢1と3。</b>ガス漏れ検知器の検知方式は、<b>半導体式・接触燃焼式・気体熱伝導度式</b>の3種類です。<span class=\"hl-warn\">熱電対式と空気管式はありません</span>(熱感知器の方式です)。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 不適当。熱電対式はガスの検知方式ではありません。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 適当。半導体式です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 不適当。空気管式はガスの検知方式ではありません。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 適当。接触燃焼式です。</span></li><li><span class=\"li-n\">5</span><span class=\"li-t\"><b>選択肢5:</b> 適当。気体熱伝導度式です。</span></li></ol>"
+  },
+  {
+    "no": "11節 【4】",
+    "type": "single",
+    "q": "ガス漏れ火災警報設備の検知器について、誤っているものは次のうちどれか。",
+    "opts": [
+      "検知器は、消防庁長官が定める基準に適合するものでなければならない。",
+      "検知器は、ガス漏れを検知し、音響警報を発するとともにガス漏れ信号を発信するものと、音響警報を発せず信号のみを発信するものとがある。",
+      "検知器は、空気より軽いガス用、空気より重いガス用及び全ガス用の3種類に分けられる。",
+      "全ガス用の検知器は、空気より軽いガスと空気より重いガスの両方のガスを検知対象としたもので、床面と天井面の中間に設置するものである。"
+    ],
+    "answer": 3,
+    "ex": "<b class='ans'>正解は選択肢4(誤っているものを選ぶ問題)。</b>全ガス用の検知器は、使用されるガスの種類により異なります。<b>空気より重いガスなら低い位置</b>に設置します。「床面と天井面の中間に設置する」とは決まっていません。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。規則24条の2の3 第2項により、消防庁長官が定める基準に適合するものでなければなりません。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい。検知器には、音響警報(警報ブザー)を備えたものと、信号のみ発信するものがあります。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 正しい。軽いガス用・重いガス用・全ガス用の3種類です。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り。全ガス用は、使うガスの種類により設置位置が異なります(重いガスなら低い位置)。これが答え。</span></li></ol>"
+  },
+  {
+    "no": "11節 【8】",
+    "type": "multi",
+    "q": "下の図(省略)は、ガス漏れ火災警報設備の構成例を示したものである。下の説明文1〜4のうち、正しいものを2つ選びなさい。(本の問題は、各文に「○」か「×」をつける形式です。ここでは、正しいものを選ぶ形にしました。)",
+    "opts": [
+      "検知器の検知方式は、半導体式、接触燃焼式、気体熱伝導度式の3種類に分類される。",
+      "有電圧出力方式とは、通常監視時とガス漏れ検知時に異なる電圧を出力する方式である。",
+      "消防法令上、受信機の受信開始からガス漏れ表示までの所要時間は、10秒以内と定められている。",
+      "消防庁告示上、中継器の受信開始から発信開始までの所要時間は、90秒以内と定められている。"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "ex": "<b class='ans'>正解は選択肢1と2(本の答えは 1…○、2…○、3…×、4…×)。</b><ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい(○)。検知方式は3種類です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい(○)。有電圧出力方式は、監視時と検知時で異なる電圧を出力します。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り(×)。受信機は、ガス漏れ信号の受信開始からガス漏れ表示までの所要時間が<b>60秒以内</b>であること。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り(×)。中継器は、受信開始から発信開始までの所要時間が<b>5秒以内</b>、又は一定条件のとき<b>60秒以内</b>であること。</span></li></ol>"
+  }
+];
+
+  renderQuiz(PROBLEMS_CH4_11, 'quizArea-ch4-11');
+
+  var PROBLEMS_CH4_12 = [
+  {
+    "no": "11節 【3】",
+    "type": "single",
+    "q": "ガス漏れ火災警報設備の警報装置の設置について、誤っているものは次のうちどれか。",
+    "opts": [
+      "音声警報装置のスピーカーは、各階ごとに、その階の各部分から一のスピーカーまでの水平距離が35m以下となるように設けること。",
+      "音声警報装置の音圧及び音色は、他の警報音又は騒音と明らかに区別して聞き取ることができること。",
+      "検知区域警報装置の音圧は、それぞれの検知区域警報装置から1m離れた位置で70dB以上となるものであること。",
+      "警報機能を有する検知器を設置する場合及び機械室その他常時人がいない場所には、検知区域警報装置を設けないことができる。"
+    ],
+    "answer": 0,
+    "ex": "<b class='ans'>正解は選択肢1(誤っているものを選ぶ問題)。</b>スピーカーの水平距離は「35m以下」ではなく<b>25m以下</b>です。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 誤り。35mではなく<b>25m以下</b>(これが答え)。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい。音声警報装置の音圧・音色は、他の警報音や騒音と明らかに区別して聞き取れること。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 正しい。検知区域警報装置は、1m離れた位置で<b>70dB以上</b>。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 正しい。警報機能を有する検知器を設置する場合や、機械室など常時人がいない場所(及び貫通部)には設けないことができます。</span></li></ol>"
+  },
+  {
+    "no": "11節 【5】",
+    "type": "single",
+    "q": "ガス漏れ火災警報設備の検知器の標準遅延時間及び受信機の標準遅延時間の合計として、消防法令に定められているものは、次のうちどれか。",
+    "opts": [
+      "30秒以内",
+      "60秒以内",
+      "90秒以内",
+      "120秒以内"
+    ],
+    "answer": 1,
+    "ex": "<b class='ans'>正解は選択肢2。</b>検知器の標準遅延時間と受信機の標準遅延時間の合計は、<b>60秒以内</b>です(規則24条の2の3 8号)。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 誤り。30秒以内ではなく60秒以内です。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 正しい。合計<b>60秒以内</b>。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。90秒以内ではなく60秒以内です。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り。120秒以内ではなく60秒以内です。</span></li></ol>"
+  },
+  {
+    "no": "11節 【6】",
+    "type": "single",
+    "q": "ガス漏れ火災警報設備の検知器の取付け場所として、正しいものは次のうちどれか。ただし、検知対象ガスの空気に対する比重は、1未満とする。",
+    "opts": [
+      "ガス燃焼機器から水平距離8m以内で、検知器の上端が床面の上方0.3m以内となる位置",
+      "ガス燃焼機器から水平距離12m以内で、検知器の上端が床面の上方0.3m以内となる位置",
+      "ガス燃焼機器から水平距離8m以内で、検知器の下端が天井面等の下方0.3m以内となる位置",
+      "ガス燃焼機器から水平距離12m以内で、検知器の下端が天井面等の下方0.3m以内となる位置"
+    ],
+    "answer": 2,
+    "ex": "<b class='ans'>正解は選択肢3。</b>比重が1未満は<b>軽ガス</b>(主に都市ガス)です。ガス燃焼機器又は貫通部から<b>水平距離8m以内</b>で、検知器の<b>下端</b>が天井面等の<b>下方0.3m以内</b>に設けます。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 誤り。「上端が床面の上方0.3m以内」は、比重が1を超える<b>重ガス</b>用の高さです。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。12mではなく8m以内で、高さも天井近く(下端が天井面等の下方0.3m以内)です。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 正しい。軽ガスは、8m以内・下端が天井面等の下方0.3m以内。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り。12mではなく<b>8m以内</b>です。</span></li></ol>"
+  },
+  {
+    "no": "11節 【7】",
+    "type": "single",
+    "q": "ガス漏れ火災警報設備の検知器の取付け場所に関する次の文中の( )に当てはまる数値の組合せとして、消防法令に定められているものはどれか。ただし、検知対象ガスの空気に対する比重は、1を超えるものとする。 ア「ガス燃焼機器又は貫通部から水平距離で(ア)m以内の位置に設けること。」 イ「温泉の採取のための設備の周囲の長さ(イ)mにつき1個以上、当該温泉の採取のための設備付近でガスを有効に検知できる場所に設けるとともに、ガスの濃度を指示するための装置を設けること。この場合において、当該装置は、防災センター等に設けること。」",
+    "opts": [
+      "<b>ア</b> 4 ／ <b>イ</b> 10",
+      "<b>ア</b> 4 ／ <b>イ</b> 20",
+      "<b>ア</b> 8 ／ <b>イ</b> 10",
+      "<b>ア</b> 8 ／ <b>イ</b> 20"
+    ],
+    "answer": 0,
+    "ex": "<b class='ans'>正解は選択肢1。</b>比重が1を超える<b>重ガス</b>(プロパンガス)なので、(ア)は<b>4m</b>(軽ガスは8m)。(イ)の温泉の採取設備は、周囲の長さ<b>10m</b>につき1個以上です。<ol class=\"def-list\"><li><span class=\"li-n\">1</span><span class=\"li-t\"><b>選択肢1:</b> 正しい。(ア)重ガスは4m、(イ)温泉は10m。</span></li><li><span class=\"li-n\">2</span><span class=\"li-t\"><b>選択肢2:</b> 誤り。(ア)は合っていますが、(イ)は20mではなく10mです。</span></li><li><span class=\"li-n\">3</span><span class=\"li-t\"><b>選択肢3:</b> 誤り。(ア)8mは軽ガスの数字です(重ガスは4m)。(イ)の10mは合っています。</span></li><li><span class=\"li-n\">4</span><span class=\"li-t\"><b>選択肢4:</b> 誤り。(ア)も(イ)も合っていません。</span></li></ol>"
+  }
+];
+
+  renderQuiz(PROBLEMS_CH4_12, 'quizArea-ch4-12');
+
   // 案A: 全節の頻出問題をまとめた画面
   var FREQ_PROBLEMS_CH1 = [].concat(
     PROBLEMS_CH1_1, PROBLEMS_CH1_2, PROBLEMS_CH1_3, PROBLEMS_CH1_4, PROBLEMS_CH1_5, PROBLEMS_CH1_6,
@@ -6974,7 +7368,7 @@
   renderSecList(CH1_SECTIONS, 1, 'secList-1');
   renderSecList(CH2_SECTIONS, 2, 'secList-2');
   renderSecList(CH3_SECTIONS, 3, 'secList-3', {2: 1, 3: 1, 5: 4, 7: 6, 8: 6, 10: 9, 11: 9, 13: 12, 14: 12, 15: 12, 16: 12, 18: 17, 19: 17, 20: 17, 21: 17, 22: 17, 24: 23, 25: 23, 26: 23, 27: 23});
-  renderSecList(CH4_SECTIONS, 4, 'secList-4');
+  renderSecList(CH4_SECTIONS, 4, 'secList-4', null, {11: '11前', 12: '11後'});
 
   // 全問の正解と解説をまとめて表示するスイッチ(各節・頻出まとめ)
   document.querySelectorAll('.quiz-list').forEach(function(list){
